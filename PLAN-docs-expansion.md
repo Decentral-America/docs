@@ -1,7 +1,25 @@
 # DecentralChain Docs — Expansion Plan
 
-**Status:** Proposed · **Branch base:** `dev` · **Owner:** Docs / Developer Relations
+**Status:** Delivered with deferrals (reviewed 2026-12-02, ECO-2130) · **Branch base:** `dev` · **Owner:** Docs / Developer Relations
 **Goal:** Close the documentation gap identified against a reference blockchain documentation set by writing original, DecentralChain-native content for every missing section, with no dependency on any third-party project's text, branding, endpoints or tooling.
+
+---
+
+## 0. Work package status (2026-12-02)
+
+Paths are under `docs/` unless they start with `.github/`. "Done" means the pages or files are in the repository; it is not a new line-by-line technical review. Deferred items target the docs release after `docs-v2026.10`; no tickets have been opened for them yet. Sections 1 to 8 below are the original plan, kept for reference.
+
+| WP | Status | Evidence | Deferred or dropped (reason → target) |
+|---|---|---|---|
+| WP0 Foundations | Done | `_terminology.md`, `_page-template.md`, `06_glossary.md`, `.github/workflows/docs_checks.yml` (independence check) | none |
+| WP1 Fundamentals | Done, one item deferred | `02_decentralchain/`: `01_account.rst`, `02_token(asset).rst`, `03_transaction.rst`, `04_block.rst`, `05_node.rst`, `06_order.rst`, `07_oracle.rst`, `08_mainnet-testnet-stagenet.rst`, `09_protocol.rst`, `10_binary-format.rst`; `06_glossary.md` | A "Verified against node-scala vX.Y" stamp on every `.rst` page: needs a per-page re-check against source, which was not done here → next docs release |
+| WP2 Ride reference | Done, one item dropped | `03_ride-language/`: `01_syntax-basics.rst` to `07_dapp-to-app-invocation.rst`, `08_stdlib-versions.md`, `09_complexity-changes.md`, `10_limitations.md`, `11_previous-versions.md`, `12_libraries-and-imports.md`, generated tables in `13_function-reference/` (`scripts/generate_ride_reference.py`, `.github/workflows/ride_reference.yml`) | Feature 30 (InvokeVersionGating): dropped. node-scala planned its removal (`docs/superpowers/plans/2026-08-30-testnet-final.md` in that repository) and its sources no longer define it |
+| WP3 Building Apps | Done, one item deferred | `04_building-apps/`: `01_developer-tools.md`, `developer-tools/01_ride-repl.md`, `05_node-grpc.md`, `06_data-service-api.md`, `07_smart-contracts-overview.md`, `08_creating-and-launching-a-dapp.md`, `09_smart-accounts.md`, `10_smart-assets.md`, `11_blockchain-updates.md`, `12_matcher-api.md`, `13_api-reference.md`, `how-to/01_airdrop.md` to `how-to/05_list-as-argument.md`, `sdk/01_typescript.md`, `sdk/02_java.md`; samples in `_samples/` run by `.github/workflows/samples_testnet.yml` | One guide page per TypeScript package: `sdk/01_typescript.md` lists all packages and the generated API reference covers their exports; separate guides wait for stable npm releases → next docs release |
+| WP4 Node Guide | Done, one item deferred | `05_node-guide/`: `01_node-rest-api.md`, `02_node-extensions.md`, `03_custom-blockchain.md`, `04_install-docker.md`, `05_configuration.md`, `06_sync-and-rollback.md`, `07_upgrade.md`, `08_wallet-and-generating.md` (covers `wallet` and `generate-blocks`), `09_logging.md`, `10_features-and-activation.md`, `11_troubleshooting.md`, `12_install-linux.md` (planned as `install-ubuntu`), `13_install-macos.md`, `14_install-windows.md`, `15_join-testnet.md` | Configuration table generated from `reference.conf`: `05_configuration.md` is hand-written and no generator exists → next docs release |
+| WP5 Ecosystem and releases | Done, two items deferred | `07_ecosystem-apps.md`, `08_release-notes.md`, `06_contributing.md` (Community section) | Script-assisted release notes: the page is hand-written. node-scala v1.8.2 and v1.8.3 entries and the "Which Version Runs Where" table need checking against the releases and live nodes → next docs release |
+| WP6 Localization and release | Partly done, rest deferred | `locales/PUBLISHED` (`es partial`), `scripts/check_translations.sh`, release tag `docs-v2026.10` | Publishing further locales: `check_translations.sh` reports `ar`, `bn`, `de`, `fr`, `hi`, `ja`, `pt`, `ru` and `zh` above 80% translated, but each needs reviewer sign-off. Completing `es`, right-to-left and CJK rendering checks, and catalogs for the new API reference page: need translators and a reviewer → next docs release |
+
+Quality gates (section 7) still deferred: configuration-table freshness check (no generator, see WP4) and Vale style lint (no project vocabulary yet) → next docs release.
 
 ---
 

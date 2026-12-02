@@ -53,6 +53,8 @@ For more complete examples, such as issuing a token, chaining transactions, aird
 
 ## Packages
 
+For the exported functions and types of each package, see the generated {doc}`TypeScript API Reference <../13_api-reference>`.
+
 The **Install** column is the version these docs are tested against. `latest` and `next` are the npm dist-tags as of 2026-10-18; check `npm view @decentralchain/<package> dist-tags` for the current values. Where `latest` is older than **Install**, the `latest` release is the one that fails to import on Node.js 24 or predates the API shown in these docs.
 
 | npm package | Install | `latest` | `next` | Description |
