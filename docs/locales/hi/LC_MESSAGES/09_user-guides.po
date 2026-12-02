@@ -25,7 +25,7 @@ msgstr "Quick start: आपका पहला ट्रांसफर"
 
 #: ../../09_user-guides/01_quick-start.md:7
 msgid "This guide takes you from nothing to a confirmed transaction on the public Testnet in about ten minutes. You create an account, get free Testnet DCC from the faucet, send 1 DCC to another address and look the transaction up in the explorer."
-msgstr "यह गाइड आपको लगभग दस मिनट में सार्वजनिक Testnet पर पुष्टि किए गए लेनदेन के लिए कुछ भी नहीं लेता है। आप एक खाता बनाते हैं, नल से मुक्त Testnet DCC प्राप्त करते हैं, 1 DCC को दूसरे पते पर भेजते हैं और एक्सप्लोरर में लेनदेन को देखते हैं।"
+msgstr "यह गाइड आपको लगभग दस मिनट में सार्वजनिक Testnet पर पुष्टि किए गए लेनदेन के लिए कुछ भी नहीं लेता है। आप एक खाता बनाते हैं, फ़ॉसेट से मुक्त Testnet DCC प्राप्त करते हैं, 1 DCC को दूसरे पते पर भेजते हैं और एक्सप्लोरर में लेनदेन को देखते हैं।"
 
 #: ../../09_user-guides/01_quick-start.md:9
 #, python-brace-format
@@ -34,7 +34,7 @@ msgstr "Testnet DCC का कोई मूल्य नहीं है, इस
 
 #: ../../09_user-guides/01_quick-start.md:12
 msgid "Followed end to end on the public Testnet on 2026-10-27: the faucet paid 10 DCC in transaction `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy`, and the transfer in step 4 is transaction `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (height 99,864)."
-msgstr "2026-10-27 पर जनता Testnet को समाप्त करने के लिए अनुवर्ती अंत: नल ने लेनदेन `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy` में 10 DCC का भुगतान किया, और चरण 4 में स्थानांतरण `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (ऊंचाई 99,864) का लेनदेन है।"
+msgstr "2026-10-27 पर जनता Testnet को समाप्त करने के लिए अनुवर्ती अंत: फ़ॉसेट ने लेनदेन `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy` में 10 DCC का भुगतान किया, और चरण 4 में स्थानांतरण `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (ऊंचाई 99,864) का लेनदेन है।"
 
 #: ../../09_user-guides/01_quick-start.md:15
 msgid "Step 1: Set Up a Project"
@@ -72,7 +72,7 @@ msgstr "Step 3: Get Testnet DCC"
 
 #: ../../09_user-guides/01_quick-start.md:43
 msgid "The Testnet faucet sends 10 DCC to an address, once every 24 hours per address. Either open [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) and paste your address, or call the faucet's API:"
-msgstr "Testnet faucet एक पते पर 10 DCC भेजता है, एक बार हर 24 घंटे प्रति पता। तो [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) खुला है और अपने पते को पेस्ट करें, या नल के एपीआई को कॉल करें:"
+msgstr "Testnet faucet एक पते पर 10 DCC भेजता है, एक बार हर 24 घंटे प्रति पता। तो [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) खुला है और अपने पते को पेस्ट करें, या फ़ॉसेट के एपीआई को कॉल करें:"
 
 #: ../../09_user-guides/01_quick-start.md:51
 msgid "A successful request returns the transfer's ID:"
@@ -134,7 +134,7 @@ msgstr "`chainId: '?'` पास करें, और `libs.crypto.address(seed,
 
 #: ../../09_user-guides/01_quick-start.md:100
 msgid "Fund the account with real DCC, for example from [Decentral.Exchange](https://decentral.exchange/). There is no Mainnet faucet."
-msgstr "खाते को वास्तविक DCC के साथ फंड करें, उदाहरण के लिए [Decentral.Exchange](https://decentral.exchange/) से। कोई Mainnet नल नहीं है।"
+msgstr "खाते को वास्तविक DCC के साथ फंड करें, उदाहरण के लिए [Decentral.Exchange](https://decentral.exchange/) से। कोई Mainnet फ़ॉसेट नहीं है।"
 
 #: ../../09_user-guides/01_quick-start.md:102
 msgid "A seed phrase is not tied to a network: the same 15 words give a Testnet address and a different Mainnet address. Use a fresh seed for Mainnet rather than one you used in scripts or tests."
@@ -352,7 +352,7 @@ msgstr "नेटवर्क के बगल में **संपादित
 
 #: ../../09_user-guides/02_cubensis-connect.md:69
 msgid "To try things out without real money, switch to **Testnet**, copy your address and get free DCC from the [Testnet faucet](https://testnet.decentralscan.com/faucet)."
-msgstr "वास्तविक पैसे के बिना चीजों की कोशिश करने के लिए, **Testnet** पर स्विच करें, अपना पता कॉपी करें और [Testnet नल](https://testnet.decentralscan.com/faucet) से मुक्त DCC प्राप्त करें।"
+msgstr "वास्तविक पैसे के बिना चीजों की कोशिश करने के लिए, **Testnet** पर स्विच करें, अपना पता कॉपी करें और [Testnet फ़ॉसेट](https://testnet.decentralscan.com/faucet) से मुक्त DCC प्राप्त करें।"
 
 #: ../../09_user-guides/02_cubensis-connect.md:71
 msgid "Send Tokens"
@@ -440,7 +440,7 @@ msgstr "[decentralscan.com](https://decentralscan.com/)"
 
 #: ../../09_user-guides/03_decentralscan.md
 msgid "[testnet.decentralscan.com](https://testnet.decentralscan.com/), with the [Testnet faucet](https://testnet.decentralscan.com/faucet)"
-msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/), [Testnet नल](https://testnet.decentralscan.com/faucet) के साथ"
+msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/), [Testnet फ़ॉसेट](https://testnet.decentralscan.com/faucet) के साथ"
 
 #: ../../09_user-guides/03_decentralscan.md:17
 msgid "Search"
@@ -622,7 +622,7 @@ msgstr "Testnet DCC"
 #: ../../09_user-guides/03_decentralscan.md:74
 #, python-brace-format
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends 10 DCC to a Testnet address, once every 24 hours per address. Paste the address and submit. The {doc}`Quick Start <01_quick-start>` shows the same request from the command line."
-msgstr "[Testnet नल](https://testnet.decentralscan.com/faucet) 10 DCC को एक Testnet पते पर भेजता है, एक बार हर 24 घंटे प्रति पता। पते को पेस्ट करें और सबमिट करें। {doc}`क्विक स्टार्ट <01_quick-start>` कमांड लाइन से उसी अनुरोध को दर्शाता है।"
+msgstr "[Testnet फ़ॉसेट](https://testnet.decentralscan.com/faucet) 10 DCC को एक Testnet पते पर भेजता है, एक बार हर 24 घंटे प्रति पता। पते को पेस्ट करें और सबमिट करें। {doc}`क्विक स्टार्ट <01_quick-start>` कमांड लाइन से उसी अनुरोध को दर्शाता है।"
 
 #: ../../09_user-guides/03_decentralscan.md:76
 msgid "Everything Is Public"

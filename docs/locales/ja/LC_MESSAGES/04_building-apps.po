@@ -206,7 +206,7 @@ msgstr "DecentralChain IDEはRide用のブラウザIDEで、構文ハイライ�
 
 #: ../../04_building-apps/01_developer-tools.md:70
 msgid "Explorer and Faucet"
-msgstr "エクスプローラーとコック"
+msgstr "エクスプローラーとフォーセット"
 
 #: ../../04_building-apps/01_developer-tools.md:72
 msgid "[DecentralScan](https://decentralscan.com/) shows blocks, transactions, accounts, tokens and the data entries of dApps, so you can check the result of every call. The Testnet explorer is at [testnet.decentralscan.com](https://testnet.decentralscan.com/)."
@@ -214,7 +214,7 @@ msgstr "[DecentralScan](https://decentralscan.com/) は、ブロック、トラ�
 
 #: ../../04_building-apps/01_developer-tools.md:73
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends free Testnet DCC to an address starting with `31`."
-msgstr "[Testnetのコック](https://testnet.decentralscan.com/faucet) は、Testnet DCC を `31` から始まるアドレスに送信します。"
+msgstr "[Testnetのフォーセット](https://testnet.decentralscan.com/faucet) は、Testnet DCC を `31` から始まるアドレスに送信します。"
 
 #: ../../04_building-apps/01_developer-tools.md:75
 #, python-brace-format
@@ -1398,7 +1398,7 @@ msgstr "Node.js 24 以降、ES モジュール (`\"type\": \"module\"` の `pack
 
 #: ../../04_building-apps/08_creating-and-launching-a-dapp.md:19
 msgid "Two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). The **campaign account** becomes the dApp and needs 0.004 DCC for its two setup transactions. The **backer account** needs the pledge plus 0.005 DCC for each call."
-msgstr "[蛇の蛇口](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウント。**キャンペーンアカウント** は、dApp となり、2 つのセットアップトランザクションに対して 0.004 DCC が必要です。**バックアアカウント** は、各呼び出しに対して、pledge と 0.005 DCC が必要です。"
+msgstr "[フォーセットフォーセット](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウント。**キャンペーンアカウント** は、dApp となり、2 つのセットアップトランザクションに対して 0.004 DCC が必要です。**バックアアカウント** は、各呼び出しに対して、pledge と 0.005 DCC が必要です。"
 
 #: ../../04_building-apps/08_creating-and-launching-a-dapp.md:20
 #, python-brace-format
@@ -2751,7 +2751,7 @@ msgstr "`@decentralchain/transactions@5.0.1` と `@decentralchain/node-api-js@2.
 
 #: ../../04_building-apps/how-to/02_payments.md:14
 msgid "You need Node.js 24 or later, a Testnet address for the shop and a funded Testnet account for the customer (see the [faucet](https://testnet.decentralscan.com/faucet))."
-msgstr "Node.js 24 以降、店舗の Testnet アドレスと顧客向けの Testnet アカウント([蛇の蛇口](https://testnet.decentralscan.com/faucet) 参照)が必要です。"
+msgstr "Node.js 24 以降、店舗の Testnet アドレスと顧客向けの Testnet アカウント([フォーセットフォーセット](https://testnet.decentralscan.com/faucet) 参照)が必要です。"
 
 #: ../../04_building-apps/how-to/02_payments.md:20
 msgid "Pay an Invoice"
@@ -2817,7 +2817,7 @@ msgstr "Node.js 24 以降は、ES モジュールとして保存されたスク�
 
 #: ../../04_building-apps/how-to/03_token-exchange.md:20
 msgid "Two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). The **exchange account** becomes the dApp and needs a little over 1 DCC: issuing the token costs 1 DCC. The **trader account** needs the purchase price plus 0.005 DCC for each call."
-msgstr "[蛇の蛇口](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウント。**為替口座** は dApp になり、1 DCC 以上が必要です。トークンコスト 1 DCC を発行します。**トレーダー口座** は、購入価格と各呼び出しの 0.005 DCC が必要です。"
+msgstr "[フォーセットフォーセット](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウント。**為替口座** は dApp になり、1 DCC 以上が必要です。トークンコスト 1 DCC を発行します。**トレーダー口座** は、購入価格と各呼び出しの 0.005 DCC が必要です。"
 
 #: ../../04_building-apps/how-to/03_token-exchange.md:21
 #, python-brace-format
@@ -2882,7 +2882,7 @@ msgstr "スクリプトは、公開のTestnetノード(2026-10-25)で、`vote` �
 #: ../../04_building-apps/how-to/04_voting.md:14
 #, python-brace-format
 msgid "You need Node.js 24 or later, the `compileRide` helper from {ref}`Compile a Script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, and two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). Use a fresh **poll account**: once its script is set, it can never send a transaction again. The **voter account** needs 0.005 DCC for each vote."
-msgstr "Node.js 24以降、{ref}`スクリプトをコンパイルする <04_building-apps/07_smart-contracts-overview:Compile a Script>` の `compileRide` ヘルパーと [蛇の蛇口](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウントが必要です。スクリプトがセットされると、新しい **投票口座** を使用します。トランザクションを再度送信することはできません。**投票者アカウント** は、各投票の0.005 DCCを必要とします。"
+msgstr "Node.js 24以降、{ref}`スクリプトをコンパイルする <04_building-apps/07_smart-contracts-overview:Compile a Script>` の `compileRide` ヘルパーと [フォーセットフォーセット](https://testnet.decentralscan.com/faucet) からDCCで2つのTestnetアカウントが必要です。スクリプトがセットされると、新しい **投票口座** を使用します。トランザクションを再度送信することはできません。**投票者アカウント** は、各投票の0.005 DCCを必要とします。"
 
 #: ../../04_building-apps/how-to/04_voting.md:22
 msgid "Save this as `ride/voting.ride`:"
@@ -2940,7 +2940,7 @@ msgstr "スクリプトは、公開のTestnetノード(2026-10-25)で複雑性12
 #: ../../04_building-apps/how-to/05_list-as-argument.md:15
 #, python-brace-format
 msgid "You need Node.js 24 or later, the `compileRide` helper from {ref}`Compile a Script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, and two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet): one for the dApp, one to call it."
-msgstr "Node.js 24 以降、{ref}`スクリプトをコンパイルする <04_building-apps/07_smart-contracts-overview:Compile a Script>` の `compileRide` ヘルパー、[蛇の蛇口](https://testnet.decentralscan.com/faucet) から DCC で 2 つの Testnet アカウントが必要です。dApp の 1 つで、それを呼び出します。"
+msgstr "Node.js 24 以降、{ref}`スクリプトをコンパイルする <04_building-apps/07_smart-contracts-overview:Compile a Script>` の `compileRide` ヘルパー、[フォーセットフォーセット](https://testnet.decentralscan.com/faucet) から DCC で 2 つの Testnet アカウントが必要です。dApp の 1 つで、それを呼び出します。"
 
 #: ../../04_building-apps/how-to/05_list-as-argument.md:23
 msgid "Save this as `ride/list-argument.ride`:"
