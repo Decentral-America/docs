@@ -2827,7 +2827,7 @@ msgstr "price"
 #: ../../_static/02_decentralchain/tables/012_Exchange-Transaction-JSON.csv:1
 #, python-brace-format
 msgid "Price for the amount asset nominated in the price asset, multiplied by the factor: 1) :math:`10^{8}` for the exchange transaction version 3. 2) :math:`10^{(8 + priceAssetDecimals – amountAssetDecimals)}`. Where amountAssetDecimals, priceAssetDecimals are decimals of the assets, for the exchange transaction version 2 or 1."
-msgstr "Precio por la cantidad del activo nominado en el precio del activo, multiplicado por el factor: 1) :math:`10^{8}` para la versión de transacción para intercambio 3. 2) :math:`10^{(8 + priceAssetDecimals – amountAssetDecimals )}`. Donde amountAssetDecimals, priceAssetDecimals son decimales de los activos, para la transacción para intercambio versión 2 o 1."
+msgstr "Precio por la cantidad del activo nominado en el precio del activo, multiplicado por el factor: 1) :math:`10^{8}` para la versión de transacción para intercambio 3. 2) :math:`10^{(8 + priceAssetDecimals – amountAssetDecimals)}`. Donde amountAssetDecimals, priceAssetDecimals son decimales de los activos, para la transacción para intercambio versión 2 o 1."
 
 #: ../../_static/02_decentralchain/tables/012_Exchange-Transaction-JSON.csv:1
 #: ../../_static/02_decentralchain/tables/065_Exchange-Transaction-Binary-Format-V2.csv:1
@@ -3836,7 +3836,7 @@ msgstr "El generador de bloques recibe exactamente la parte de la tarifa que no 
 #: ../../02_decentralchain/05_node.rst:43
 #, python-brace-format
 msgid "If the :ref:`transaction fees <02_decentralchain/03_transaction:Transaction Fees>` are specified in a sponsored asset, then the block generators receive the fee equivalent in DecentralCoins instead of the fee (as a general rule, in a :math:`\\frac{40}{60}` ratio):"
-msgstr "Si las :ref:`tarifas de transacción <02_decentralchain/03_transaction:Transaction Fees>` se especifican en un activo patrocinado, los generadores de bloques reciben la tarifa equivalente en DecentralCoins en lugar de la tarifa (como regla general, en :math:`relación \\frac{40}{60}`):"
+msgstr "Si las :ref:`tarifas de transacción <02_decentralchain/03_transaction:Transaction Fees>` se especifican en un activo patrocinado, los generadores de bloques reciben la tarifa equivalente en DecentralCoins en lugar de la tarifa (como regla general, en :math:`\\frac{40}{60}`):"
 
 #: ../../02_decentralchain/05_node.rst:49
 msgid "minSponsoredAssetFee is the amount of the sponsored asset equivalent to :math:`0.001` DecentralCoins. The sponsor sets this value when enabling sponsorship. For details, see the :ref:`sponsored fees <02_decentralchain/03_transaction:Sponsored Fees>` article."
@@ -4130,7 +4130,7 @@ msgstr "En órdenes de versiones 1, 2, 3: amount× price × :math:`10^{-8}`"
 #: ../../02_decentralchain/06_order.rst:65
 #, python-brace-format
 msgid "In orders of version 4: amount × price × :math:`10^{(priceAssetDecimals - amountAssetDecimals - 8)}`."
-msgstr "En los pedidos de la versión 4: amount × price × :math:`10^{(priceAssetDecimals - cantidadAssetDecimals - 8)}`."
+msgstr "En los pedidos de la versión 4: amount × price × :math:`10^{(priceAssetDecimals - amountAssetDecimals - 8)}`."
 
 #: ../../02_decentralchain/06_order.rst:67
 msgid "If the result of the calculation is a value with a fractional part, then the fractional part is discarded. Designations in the above formula:"
@@ -4628,7 +4628,7 @@ msgstr "https://testnet.decentralscan.com/"
 #: ../../02_decentralchain/08_mainnet-testnet-stagenet.rst:112
 #: ../../02_decentralchain/08_mainnet-testnet-stagenet.rst:114
 msgid "Faucet: Obtaining Tokens"
-msgstr "Grifo: Obtención de Activos"
+msgstr "Faucet: Obtención de Activos"
 
 #: ../../_static/02_decentralchain/tables/030_Faucet-Obtaining-Tokens.csv:1
 msgid "https://testnet.decentralscan.com/faucet"

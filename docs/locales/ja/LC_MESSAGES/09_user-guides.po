@@ -25,7 +25,7 @@ msgstr "クイックスタート:あなたの最初の転送"
 
 #: ../../09_user-guides/01_quick-start.md:7
 msgid "This guide takes you from nothing to a confirmed transaction on the public Testnet in about ten minutes. You create an account, get free Testnet DCC from the faucet, send 1 DCC to another address and look the transaction up in the explorer."
-msgstr "このガイドは、約10分で公開のTestnetで確認されたトランザクションには何もありません。あなたは、アカウントを作成, 蛇口から無料のTestnet DCCを取得, 1 DCCを別のアドレスに送信し、エクスプローラで取引を見て."
+msgstr "このガイドは、約10分で公開のTestnetで確認されたトランザクションには何もありません。あなたは、アカウントを作成, フォーセットから無料のTestnet DCCを取得, 1 DCCを別のアドレスに送信し、エクスプローラで取引を見て."
 
 #: ../../09_user-guides/01_quick-start.md:9
 #, python-brace-format
@@ -72,7 +72,7 @@ msgstr "ステップ3:Testnet DCCを入手"
 
 #: ../../09_user-guides/01_quick-start.md:43
 msgid "The Testnet faucet sends 10 DCC to an address, once every 24 hours per address. Either open [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) and paste your address, or call the faucet's API:"
-msgstr "Testnet の蛇口はアドレスに 10 DCC を、一度住所ごとの 24 時間送ります。[testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) を開き、アドレスを貼り付けたり、faucet の API を呼び出すこともできます。"
+msgstr "Testnet のフォーセットはアドレスに 10 DCC を、一度住所ごとの 24 時間送ります。[testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) を開き、アドレスを貼り付けたり、faucet の API を呼び出すこともできます。"
 
 #: ../../09_user-guides/01_quick-start.md:51
 msgid "A successful request returns the transfer's ID:"
@@ -105,7 +105,7 @@ msgstr "ビルダーは最低料金、0.001 DCCをセットしているので、
 #: ../../09_user-guides/01_quick-start.md:88
 #, python-brace-format
 msgid "If the node rejects the transaction, `broadcast` throws with the node's error. The common ones are `negative dcc balance` (the faucet transfer is not in a block yet, or the balance is too low) and `Wrong chain-id` (the transaction was built for another network). See {ref}`Error Responses <05_node-guide/01_node-rest-api:Error Responses>` for the full list."
-msgstr "ノードがトランザクションを拒否した場合、`broadcast` はノードのエラーで投げます。一般的なものは、`negative dcc balance` (蛇口転送はまだブロックではなく、残高が低すぎます)と `Wrong chain-id` (トランザクションは別のネットワークのために構築されました)です。{ref}`エラー応答 <05_node-guide/01_node-rest-api:Error Responses>` をフルリストで参照してください。"
+msgstr "ノードがトランザクションを拒否した場合、`broadcast` はノードのエラーで投げます。一般的なものは、`negative dcc balance` (フォーセット転送はまだブロックではなく、残高が低すぎます)と `Wrong chain-id` (トランザクションは別のネットワークのために構築されました)です。{ref}`エラー応答 <05_node-guide/01_node-rest-api:Error Responses>` をフルリストで参照してください。"
 
 #: ../../09_user-guides/01_quick-start.md:90
 msgid "Step 5: Look It Up in the Explorer"
@@ -134,7 +134,7 @@ msgstr "`chainId: '?'` を継承し、`libs.crypto.address(seed, '?')` で区切
 
 #: ../../09_user-guides/01_quick-start.md:100
 msgid "Fund the account with real DCC, for example from [Decentral.Exchange](https://decentral.exchange/). There is no Mainnet faucet."
-msgstr "実際のDCCで口座を入金し、例えば [Decentral.Exchange](https://decentral.exchange/) から。Mainnetの蛇口はありません。"
+msgstr "実際のDCCで口座を入金し、例えば [Decentral.Exchange](https://decentral.exchange/) から。Mainnetのフォーセットはありません。"
 
 #: ../../09_user-guides/01_quick-start.md:102
 msgid "A seed phrase is not tied to a network: the same 15 words give a Testnet address and a different Mainnet address. Use a fresh seed for Mainnet rather than one you used in scripts or tests."
@@ -352,7 +352,7 @@ msgstr "**編集する** はネットワークの横にある **ノードアド�
 
 #: ../../09_user-guides/02_cubensis-connect.md:69
 msgid "To try things out without real money, switch to **Testnet**, copy your address and get free DCC from the [Testnet faucet](https://testnet.decentralscan.com/faucet)."
-msgstr "実際のお金なしで物事を試してみるには、**Testnet** に切り替えて、あなたのアドレスをコピーし、[Testnetのコック](https://testnet.decentralscan.com/faucet) から無料のDCCを入手してください。"
+msgstr "実際のお金なしで物事を試してみるには、**Testnet** に切り替えて、あなたのアドレスをコピーし、[Testnetのフォーセット](https://testnet.decentralscan.com/faucet) から無料のDCCを入手してください。"
 
 #: ../../09_user-guides/02_cubensis-connect.md:71
 msgid "Send Tokens"
@@ -440,7 +440,7 @@ msgstr "[decentralscan.com](https://decentralscan.com/)"
 
 #: ../../09_user-guides/03_decentralscan.md
 msgid "[testnet.decentralscan.com](https://testnet.decentralscan.com/), with the [Testnet faucet](https://testnet.decentralscan.com/faucet)"
-msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/)、[Testnetのコック](https://testnet.decentralscan.com/faucet) で"
+msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/)、[Testnetのフォーセット](https://testnet.decentralscan.com/faucet) で"
 
 #: ../../09_user-guides/03_decentralscan.md:17
 msgid "Search"
@@ -622,7 +622,7 @@ msgstr "Testnet DCCを入手"
 #: ../../09_user-guides/03_decentralscan.md:74
 #, python-brace-format
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends 10 DCC to a Testnet address, once every 24 hours per address. Paste the address and submit. The {doc}`Quick Start <01_quick-start>` shows the same request from the command line."
-msgstr "[Testnetのコック](https://testnet.decentralscan.com/faucet) はアドレスごとに 24 時間ごとに 10 DCC を Testnet アドレスに送ります。アドレスを貼り付けて送信してください。{doc}`クイックスタート <01_quick-start>` はコマンドラインから同じリクエストを表示します。"
+msgstr "[Testnetのフォーセット](https://testnet.decentralscan.com/faucet) はアドレスごとに 24 時間ごとに 10 DCC を Testnet アドレスに送ります。アドレスを貼り付けて送信してください。{doc}`クイックスタート <01_quick-start>` はコマンドラインから同じリクエストを表示します。"
 
 #: ../../09_user-guides/03_decentralscan.md:76
 msgid "Everything Is Public"

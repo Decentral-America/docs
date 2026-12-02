@@ -65,7 +65,7 @@ msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/)"
 
 #: ../../07_ecosystem-apps.md
 msgid "Faucet"
-msgstr "蛇口"
+msgstr "フォーセット"
 
 #: ../../07_ecosystem-apps.md
 msgid "None"
@@ -160,7 +160,7 @@ msgstr "**ガイド:** {doc}`DecentralScanガイド <09_user-guides/03_decentral
 
 #: ../../07_ecosystem-apps.md:36
 msgid "Testnet Faucet"
-msgstr "Testnet のコック"
+msgstr "Testnet のフォーセット"
 
 #: ../../07_ecosystem-apps.md:38
 #, python-brace-format
@@ -183,7 +183,7 @@ msgstr "**ガイド:** {ref}`クイックスタート、ステップ3 <09_user-g
 
 #: ../../07_ecosystem-apps.md:44
 msgid "There is no Mainnet faucet."
-msgstr "Mainnetの蛇口はありません。"
+msgstr "Mainnetのフォーセットはありません。"
 
 #: ../../07_ecosystem-apps.md:48
 msgid "The browser-extension wallet. It keeps your keys encrypted in the extension and lets dApps ask for signatures without ever seeing a seed phrase. It works on Mainnet, Testnet and a custom network you choose. It is not in the browser extension stores yet, so you build it from the [DecentralChain repository](https://github.com/Decentral-America/DecentralChain/tree/main/apps/cubensis-connect)."

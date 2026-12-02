@@ -206,7 +206,7 @@ msgstr "El IDE DecentralChain es un navegador IDE para Ride, con sintaxis destac
 
 #: ../../04_building-apps/01_developer-tools.md:70
 msgid "Explorer and Faucet"
-msgstr "Explorador y Grifo"
+msgstr "Explorador y Faucet"
 
 #: ../../04_building-apps/01_developer-tools.md:72
 msgid "[DecentralScan](https://decentralscan.com/) shows blocks, transactions, accounts, tokens and the data entries of dApps, so you can check the result of every call. The Testnet explorer is at [testnet.decentralscan.com](https://testnet.decentralscan.com/)."
@@ -214,7 +214,7 @@ msgstr "[DecentralScan](https://decentralscan.com/) muestra bloques, transaccion
 
 #: ../../04_building-apps/01_developer-tools.md:73
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends free Testnet DCC to an address starting with `31`."
-msgstr "El [Grifo Testnet](https://testnet.decentralscan.com/faucet) envía gratuitamente Testnet DCC a una dirección que comienza con `31`."
+msgstr "El [Faucet Testnet](https://testnet.decentralscan.com/faucet) envía gratuitamente Testnet DCC a una dirección que comienza con `31`."
 
 #: ../../04_building-apps/01_developer-tools.md:75
 #, python-brace-format
@@ -1398,7 +1398,7 @@ msgstr "Node.js 24 o posterior, con los scripts guardados como módulos ES (`\"t
 
 #: ../../04_building-apps/08_creating-and-launching-a-dapp.md:19
 msgid "Two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). The **campaign account** becomes the dApp and needs 0.004 DCC for its two setup transactions. The **backer account** needs the pledge plus 0.005 DCC for each call."
-msgstr "Dos cuentas Testnet con DCC desde el [grifo](https://testnet.decentralscan.com/faucet). El **cuenta de campaña** se convierte en el dApp y necesita 0.004 DCC para sus dos transacciones de configuración. El **cuenta de backer** necesita la promesa más 0.005 DCC para cada llamada."
+msgstr "Dos cuentas Testnet con DCC desde el [faucet](https://testnet.decentralscan.com/faucet). El **cuenta de campaña** se convierte en el dApp y necesita 0.004 DCC para sus dos transacciones de configuración. El **cuenta de backer** necesita la promesa más 0.005 DCC para cada llamada."
 
 #: ../../04_building-apps/08_creating-and-launching-a-dapp.md:20
 #, python-brace-format
@@ -2751,7 +2751,7 @@ msgstr "La muestra se escribe contra `@decentralchain/transactions@5.0.1` y `@de
 
 #: ../../04_building-apps/how-to/02_payments.md:14
 msgid "You need Node.js 24 or later, a Testnet address for the shop and a funded Testnet account for the customer (see the [faucet](https://testnet.decentralscan.com/faucet))."
-msgstr "Necesita Node.js 24 o posterior, una dirección Testnet para la tienda y una cuenta Testnet financiada para el cliente (ver el [grifo](https://testnet.decentralscan.com/faucet))."
+msgstr "Necesita Node.js 24 o posterior, una dirección Testnet para la tienda y una cuenta Testnet financiada para el cliente (ver el [faucet](https://testnet.decentralscan.com/faucet))."
 
 #: ../../04_building-apps/how-to/02_payments.md:20
 msgid "Pay an Invoice"
@@ -2817,7 +2817,7 @@ msgstr "Node.js 24 o posterior, con los scripts guardados como módulos ES."
 
 #: ../../04_building-apps/how-to/03_token-exchange.md:20
 msgid "Two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). The **exchange account** becomes the dApp and needs a little over 1 DCC: issuing the token costs 1 DCC. The **trader account** needs the purchase price plus 0.005 DCC for each call."
-msgstr "Dos cuentas Testnet con DCC desde el [grifo](https://testnet.decentralscan.com/faucet). El **Cuenta de cambio** se convierte en el dApp y necesita un poco más de 1 DCC: la emisión de los costes del token 1 DCC. El **Cuenta comercial** necesita el precio de compra más 0.005 DCC para cada llamada."
+msgstr "Dos cuentas Testnet con DCC desde el [faucet](https://testnet.decentralscan.com/faucet). El **Cuenta de cambio** se convierte en el dApp y necesita un poco más de 1 DCC: la emisión de los costes del token 1 DCC. El **Cuenta comercial** necesita el precio de compra más 0.005 DCC para cada llamada."
 
 #: ../../04_building-apps/how-to/03_token-exchange.md:21
 #, python-brace-format
@@ -2882,7 +2882,7 @@ msgstr "El script compila en el nodo Testnet público (2026-10-25) con complejid
 #: ../../04_building-apps/how-to/04_voting.md:14
 #, python-brace-format
 msgid "You need Node.js 24 or later, the `compileRide` helper from {ref}`Compile a Script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, and two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet). Use a fresh **poll account**: once its script is set, it can never send a transaction again. The **voter account** needs 0.005 DCC for each vote."
-msgstr "Necesitas Node.js 24 o posterior, el ayudante `compileRide` de {ref}`Compilar un script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, y dos cuentas Testnet con DCC del [grifo](https://testnet.decentralscan.com/faucet). Utilice un **cuenta de encuestas** fresco: una vez que se establece su script, nunca puede enviar una transacción de nuevo. El **Cuenta de votantes** necesita 0.005 DCC para cada voto."
+msgstr "Necesitas Node.js 24 o posterior, el ayudante `compileRide` de {ref}`Compilar un script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, y dos cuentas Testnet con DCC del [faucet](https://testnet.decentralscan.com/faucet). Utilice un **cuenta de encuestas** fresco: una vez que se establece su script, nunca puede enviar una transacción de nuevo. El **Cuenta de votantes** necesita 0.005 DCC para cada voto."
 
 #: ../../04_building-apps/how-to/04_voting.md:22
 msgid "Save this as `ride/voting.ride`:"
@@ -2940,7 +2940,7 @@ msgstr "El guión compila en el nodo público Testnet (2026-10-25) con complejid
 #: ../../04_building-apps/how-to/05_list-as-argument.md:15
 #, python-brace-format
 msgid "You need Node.js 24 or later, the `compileRide` helper from {ref}`Compile a Script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, and two Testnet accounts with DCC from the [faucet](https://testnet.decentralscan.com/faucet): one for the dApp, one to call it."
-msgstr "Necesitas Node.js 24 o posterior, el ayudante `compileRide` de {ref}`Compilar un script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, y dos cuentas Testnet con DCC del [grifo](https://testnet.decentralscan.com/faucet): una para el dApp, una para llamarlo."
+msgstr "Necesitas Node.js 24 o posterior, el ayudante `compileRide` de {ref}`Compilar un script <04_building-apps/07_smart-contracts-overview:Compile a Script>`, y dos cuentas Testnet con DCC del [faucet](https://testnet.decentralscan.com/faucet): una para el dApp, una para llamarlo."
 
 #: ../../04_building-apps/how-to/05_list-as-argument.md:23
 msgid "Save this as `ride/list-argument.ride`:"

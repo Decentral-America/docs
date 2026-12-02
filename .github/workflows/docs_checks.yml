@@ -43,6 +43,12 @@ jobs:
     - name: No stub pages (under 60 lines and not in docs/scripts/short_pages_allowlist.txt)
       run: python3 docs/scripts/check_page_length.py
 
+    - name: Translation catalog lint (errors fail, glossary warnings are for reviewers)
+      run: |
+        pip install --quiet "$(grep -i '^babel' docs/requirements.txt || echo babel)"
+        python3 docs/scripts/test_check_locale_quality.py
+        python3 docs/scripts/check_locale_quality.py
+
   samples_typecheck:
     # Confirms docs/_samples/*.ts compiles against the pinned, *published*
     # npm versions, that those packages load at runtime on Node.js 24, and
