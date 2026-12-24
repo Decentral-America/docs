@@ -230,8 +230,8 @@ msgid "DecentralChain's SDK is developed in one open-source monorepo, [Decentral
 msgstr "O SDK do DecentralChain é desenvolvido em um monorepo de código aberto, o [Decentral-America/DecentralChain](https://github.com/Decentral-America/DecentralChain), lançado sob a licença do MIT. Os pacotes TypeScript são publicados para npm sob o escopo `@decentralchain`; o Java SDK é publicado para Maven Central."
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:6
-msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 24 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
-msgstr "Cada linha `npm install` nestes documentos fixa uma versão exata que o CI instala e importa no Node.js 24 em cada solicitação de pull (`docs/scripts/check_install_snippets.py`). Vários pacotes têm uma versão de trabalho mais recente na tag npm `next` do que no `latest`; até que esses sejam promovidos, **instalar as versões exatas mostradas aqui**, não um nome de pacote nu. Todos os pacotes são ESM-somente e requerem Node.js 24 ou posterior."
+msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 26 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
+msgstr "Cada linha `npm install` nestes documentos fixa uma versão exata que o CI instala e importa no Node.js 26 em cada solicitação de pull (`docs/scripts/check_install_snippets.py`). Vários pacotes têm uma versão de trabalho mais recente na tag npm `next` do que no `latest`; até que esses sejam promovidos, **instalar as versões exatas mostradas aqui**, não um nome de pacote nu. Todos os pacotes são ESM-somente e requerem Node.js 24 ou posterior."
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:10
 msgid "`@decentralchain/node-api-grpc` has **no published npm release** yet. See [Node gRPC API](05_node-grpc)."
@@ -750,8 +750,8 @@ msgid "For historical or aggregated queries — asset search, DEX exchange histo
 msgstr "Para consultas históricas ou agregadas — busca de ativos, histórico de trocas DEX, listas de transações paginadas — um serviço de dados é mais rápido do que reproduzir o histórico de transações de um nó. [`@decentralchain/data-service-client-js`](https://www.npmjs.com/package/@decentralchain/data-service-client-js) é o cliente oficial do TypeScript para ele."
 
 #: ../../04_building-apps/06_data-service-api.md:6
-msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 24 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
-msgstr "Verificado contra o `@decentralchain/data-service-client-js` 4.2.0 no npm (instalado e importado no Node.js 24 pelo docs CI). O monorepo está renomeando o pacote para `data-service-client`; esse nome ainda não foi publicado."
+msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 26 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
+msgstr "Verificado contra o `@decentralchain/data-service-client-js` 4.2.0 no npm (instalado e importado no Node.js 26 pelo docs CI). O monorepo está renomeando o pacote para `data-service-client`; esse nome ainda não foi publicado."
 
 #: ../../04_building-apps/06_data-service-api.md:9
 msgid "Public endpoints"

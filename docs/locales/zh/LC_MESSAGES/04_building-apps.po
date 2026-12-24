@@ -230,8 +230,8 @@ msgid "DecentralChain's SDK is developed in one open-source monorepo, [Decentral
 msgstr ""
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:6
-msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 24 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
-msgstr "这些道克中的每条 `npm install` 行会标出一个精确的版本,CI在每次拉取请求(`docs/scripts/check_install_snippets.py`)时都会在Node.js 24上安装并导入.有好几种软件包在npm `next` 标签上有较 `latest` 更新的工作发布;在被推广之前, **安装此处显示的精确版本**,不是赤裸的软件包名称.所有软件包只采用无害环境管理,需要Node.js 24或更晚。"
+msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 26 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
+msgstr "这些道克中的每条 `npm install` 行会标出一个精确的版本,CI在每次拉取请求(`docs/scripts/check_install_snippets.py`)时都会在Node.js 26上安装并导入.有好几种软件包在npm `next` 标签上有较 `latest` 更新的工作发布;在被推广之前, **安装此处显示的精确版本**,不是赤裸的软件包名称.所有软件包只采用无害环境管理,需要Node.js 24或更晚。"
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:10
 msgid "`@decentralchain/node-api-grpc` has **no published npm release** yet. See [Node gRPC API](05_node-grpc)."
@@ -750,8 +750,8 @@ msgid "For historical or aggregated queries — asset search, DEX exchange histo
 msgstr "对于历史或汇总的查询——资产搜索,DEX交换历史,相接交易列表——一个数据服务比自己重放节点的交易历史要快.[`@decentralchain/data-service-client-js`](https://www.npmjs.com/package/@decentralchain/data-service-client-js) 是它的官方TypeScript客户端."
 
 #: ../../04_building-apps/06_data-service-api.md:6
-msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 24 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
-msgstr "以npm的 `@decentralchain/data-service-client-js` 4.2.0(由文件CI在Node.js 24上安装和进口)进行验证.monrepo将软件包更名为 `data-service-client`;该名称尚未发布."
+msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 26 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
+msgstr "以npm的 `@decentralchain/data-service-client-js` 4.2.0(由文件CI在Node.js 26上安装和进口)进行验证.monrepo将软件包更名为 `data-service-client`;该名称尚未发布."
 
 #: ../../04_building-apps/06_data-service-api.md:9
 msgid "Public endpoints"

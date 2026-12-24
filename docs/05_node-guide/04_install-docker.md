@@ -59,7 +59,7 @@ docker run -d \
   -e DCC_NETWORK=custom \
   -e DCC_HEAP_SIZE=2g \
   -e DCC_REST_API_BIND=0.0.0.0 \
-  ghcr.io/decentral-america/node-scala:1.8.1
+  ghcr.io/decentral-america/node-scala:1.8.3
 ```
 
 ```{important}
@@ -75,7 +75,7 @@ The same node with Docker Compose, with `dcc.conf` next to `compose.yaml`:
 ```yaml
 services:
   dcc-testnet:
-    image: ghcr.io/decentral-america/node-scala:1.8.1
+    image: ghcr.io/decentral-america/node-scala:1.8.3
     container_name: dcc-testnet
     restart: unless-stopped
     stop_signal: SIGINT
