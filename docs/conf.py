@@ -158,7 +158,8 @@ autosectionlabel_maxdepth = 7
 # 04_script-types.rst repeats headings (e.g. two "Verifier Function" sections)
 # across script types on purpose; silence the resulting duplicate-label noise
 # instead of treating it as a build-breaking warning.
-suppress_warnings = ["autosectionlabel.*"]
+# design.card_legacy: the cards still use the ^^^ / +++ separators, which sphinx-design renders as before.
+suppress_warnings = ["autosectionlabel.*", "design.card_legacy"]
 
 # Add any paths that contain templates here, relative to this directory.
 templates_path = ['_templates']

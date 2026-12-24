@@ -1,5 +1,5 @@
 % Every `npm install` line and every `import ... from '@decentralchain/...'`
-% on this page is installed and imported on Node.js 24 by CI
+% on this page is installed and imported on Node.js 26 by CI
 % (docs/scripts/check_install_snippets.py), and docs/_samples/*.ts typecheck
 % the full examples against the same pinned versions.
 
