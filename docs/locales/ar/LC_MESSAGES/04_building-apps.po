@@ -230,8 +230,8 @@ msgid "DecentralChain's SDK is developed in one open-source monorepo, [Decentral
 msgstr "DecentralChainSDK تم تطويرها في واحد من مصادر مفتوحة، [Decentral-America/DecentralChain](https://github.com/Decentral-America/DecentralChain)، محررة بموجب رخصة معهد ماساتشوستس للتكنولوجيا وتُنشر الطرود TypeScript في إطار النطاق `@decentralchain`؛ وتُنشر صحيفة &quot; جافا د. ك. &quot; إلى مركز مافين."
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:6
-msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 24 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
-msgstr "ويضع كل خط `npm install` في هذه الوثائق نصاً دقيقاً يركّز فيه CI وواردات على Node.js 24 على كل طلب سحب (`docs/scripts/check_install_snippets.py`). وهناك عدة مجموعات من الطرود التي لديها إصدارات عمل جديدة على بطاقة Npm `next` بدلاً من ذلك على `latest`؛ وإلى أن يتم ترقيتها، **جهز النسخ المحددة هنا**، ليس اسماً من فئة الحزمة الخالصة. وجميع هذه الطرود هي إمارة أوتوماتيكية فقط وتتطلب Node.js 24 أو فيما بعد."
+msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 26 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
+msgstr "ويضع كل خط `npm install` في هذه الوثائق نصاً دقيقاً يركّز فيه CI وواردات على Node.js 26 على كل طلب سحب (`docs/scripts/check_install_snippets.py`). وهناك عدة مجموعات من الطرود التي لديها إصدارات عمل جديدة على بطاقة Npm `next` بدلاً من ذلك على `latest`؛ وإلى أن يتم ترقيتها، **جهز النسخ المحددة هنا**، ليس اسماً من فئة الحزمة الخالصة. وجميع هذه الطرود هي إمارة أوتوماتيكية فقط وتتطلب Node.js 24 أو فيما بعد."
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:10
 msgid "`@decentralchain/node-api-grpc` has **no published npm release** yet. See [Node gRPC API](05_node-grpc)."
@@ -750,8 +750,8 @@ msgid "For historical or aggregated queries — asset search, DEX exchange histo
 msgstr "من أجل الاستفسارات التاريخية أو المجمّعة، البحث عن الأصول، تاريخ تبادل المعلومات، قوائم المعاملات الممهدة... خدمة البيانات أسرع من إعادة صياغة سجل معاملات العقد بنفسك. [`@decentralchain/data-service-client-js`](https://www.npmjs.com/package/@decentralchain/data-service-client-js) هو العميل الرسمي TypeScript لذلك."
 
 #: ../../04_building-apps/06_data-service-api.md:6
-msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 24 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
-msgstr "مصدق عليه من `@decentralchain/data-service-client-js` 4.2.0 على نون بوم (مُعادل ومستورد في Node.js 24 بواسطة docs CI). ويعيد احتكار الطرد إلى `data-service-client`؛ ولا يُنشر هذا الاسم بعد."
+msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 26 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
+msgstr "مصدق عليه من `@decentralchain/data-service-client-js` 4.2.0 على نون بوم (مُعادل ومستورد في Node.js 26 بواسطة docs CI). ويعيد احتكار الطرد إلى `data-service-client`؛ ولا يُنشر هذا الاسم بعد."
 
 #: ../../04_building-apps/06_data-service-api.md:9
 msgid "Public endpoints"

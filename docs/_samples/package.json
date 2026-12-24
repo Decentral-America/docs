@@ -6,8 +6,8 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
-    "typescript": "^5.7.0"
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "@decentralchain/transactions": "5.0.1",

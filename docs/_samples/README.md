@@ -8,7 +8,7 @@ out of date with the SDK.
 `package.json` pins the exact versions the docs tell readers to install
 (see `docs/04_building-apps/sdk/01_typescript.md`). Several of
 them are on the npm `next` tag because the `latest` release fails to
-import on Node.js 24. `node-api-grpc` has no published release yet, so
+import on Node.js 26. `node-api-grpc` has no published release yet, so
 its page is not sampled here.
 ```
 

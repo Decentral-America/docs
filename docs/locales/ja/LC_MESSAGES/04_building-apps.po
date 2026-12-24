@@ -230,8 +230,8 @@ msgid "DecentralChain's SDK is developed in one open-source monorepo, [Decentral
 msgstr "DecentralChainのSDKは、MITライセンスでリリースされたオープンソースのモノレポ、[Decentral-America/DecentralChain](https://github.com/Decentral-America/DecentralChain) で開発されています。TypeScriptパッケージは、`@decentralchain` スコープのnpmに公開されます。Java SDKはMaven Centralに公開されています。"
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:6
-msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 24 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
-msgstr "これらのdocsのすべての `npm install` ラインは、CIがすべてのプルリクエスト(`docs/scripts/check_install_snippets.py`)にNode.js 24にインストールしてインポートする正確なバージョンをピン留めします。いくつかのパッケージには、`latest` よりもnpm `next` タグでより新しい作業リリースがあります。これらが促進されるまで、**ここに示す正確なバージョンをインストールします。** は、ベアパッケージ名ではありません。全てのパッケージはESMのみで、Node.js 24以降が必要です。"
+msgid "Every `npm install` line in these docs pins an exact version that CI installs and imports on Node.js 26 on every pull request (`docs/scripts/check_install_snippets.py`). Several packages have a newer working release on the npm `next` tag than on `latest`; until those are promoted, **install the exact versions shown here**, not a bare package name. All packages are ESM-only and require Node.js 24 or later."
+msgstr "これらのdocsのすべての `npm install` ラインは、CIがすべてのプルリクエスト(`docs/scripts/check_install_snippets.py`)にNode.js 26にインストールしてインポートする正確なバージョンをピン留めします。いくつかのパッケージには、`latest` よりもnpm `next` タグでより新しい作業リリースがあります。これらが促進されるまで、**ここに示す正確なバージョンをインストールします。** は、ベアパッケージ名ではありません。全てのパッケージはESMのみで、Node.js 24以降が必要です。"
 
 #: ../../04_building-apps/02_client-libraries-and-sdk.md:10
 msgid "`@decentralchain/node-api-grpc` has **no published npm release** yet. See [Node gRPC API](05_node-grpc)."
@@ -750,8 +750,8 @@ msgid "For historical or aggregated queries — asset search, DEX exchange histo
 msgstr "歴史的または集計されたクエリの場合 — 資産検索、DEX 交換履歴、取引リストの開始 — ノードのトランザクション履歴を再再生するよりもデータサービスが高速になります。[`@decentralchain/data-service-client-js`](https://www.npmjs.com/package/@decentralchain/data-service-client-js) はTypeScriptの公式クライアントです。"
 
 #: ../../04_building-apps/06_data-service-api.md:6
-msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 24 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
-msgstr "`@decentralchain/data-service-client-js` 4.2.0 を npm で検証(docs CI により、Node.js 24 にインストールおよびインポート)。Monorepo は、パッケージを `data-service-client` にリネームしています。その名前はまだ公開されていません。"
+msgid "Verified against `@decentralchain/data-service-client-js` 4.2.0 on npm (installed and imported on Node.js 26 by the docs CI). The monorepo is renaming the package to `data-service-client`; that name is not published yet."
+msgstr "`@decentralchain/data-service-client-js` 4.2.0 を npm で検証(docs CI により、Node.js 26 にインストールおよびインポート)。Monorepo は、パッケージを `data-service-client` にリネームしています。その名前はまだ公開されていません。"
 
 #: ../../04_building-apps/06_data-service-api.md:9
 msgid "Public endpoints"
