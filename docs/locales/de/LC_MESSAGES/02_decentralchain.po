@@ -4628,7 +4628,7 @@ msgstr "https://testnet.decentralscan.com/"
 #: ../../02_decentralchain/08_mainnet-testnet-stagenet.rst:112
 #: ../../02_decentralchain/08_mainnet-testnet-stagenet.rst:114
 msgid "Faucet: Obtaining Tokens"
-msgstr "Wasserhahn: Token erhalten"
+msgstr "Faucet: Token erhalten"
 
 #: ../../_static/02_decentralchain/tables/030_Faucet-Obtaining-Tokens.csv:1
 msgid "https://testnet.decentralscan.com/faucet"

@@ -41,4 +41,5 @@ New to smart contracts on DecentralChain? Start with the {doc}`Smart Contracts O
 10_smart-assets
 11_blockchain-updates
 12_matcher-api
+13_api-reference
 ```

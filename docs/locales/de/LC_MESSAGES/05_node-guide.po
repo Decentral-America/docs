@@ -2647,7 +2647,7 @@ msgstr "`https://testnet.decentralscan.com/`"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Faucet"
-msgstr "Wasserhahn"
+msgstr "Faucet"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "`https://testnet.decentralscan.com/faucet`"
@@ -2699,7 +2699,7 @@ msgstr "Testnet DCC erhalten"
 
 #: ../../05_node-guide/15_join-testnet.md:154
 msgid "Open the [faucet](https://testnet.decentralscan.com/faucet) and enter a Testnet address (it starts with `31`). To create an address, use the [wallet](https://testnet.decentral.exchange/) or `libs.crypto.address(seed, '!')` from `@decentralchain/transactions` (see [How-To Guides](../04_building-apps/03_how-to-guides))."
-msgstr "Öffnen Sie den [Wasserhahn](https://testnet.decentralscan.com/faucet) und geben Sie eine Testnet-Adresse ein (sie beginnt mit `31`). Um eine Adresse zu erstellen, verwenden Sie [Brieftasche](https://testnet.decentral.exchange/) oder `libs.crypto.address(seed, '!')` aus `@decentralchain/transactions` (siehe [How-To Guides](../04_building-apps/03_how-to-guides))."
+msgstr "Öffnen Sie den [Faucet](https://testnet.decentralscan.com/faucet) und geben Sie eine Testnet-Adresse ein (sie beginnt mit `31`). Um eine Adresse zu erstellen, verwenden Sie [Brieftasche](https://testnet.decentral.exchange/) oder `libs.crypto.address(seed, '!')` aus `@decentralchain/transactions` (siehe [How-To Guides](../04_building-apps/03_how-to-guides))."
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Open to the internet?"

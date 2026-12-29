@@ -206,7 +206,7 @@ msgstr ""
 
 #: ../../04_building-apps/01_developer-tools.md:70
 msgid "Explorer and Faucet"
-msgstr "المستكشفون والفوكيت"
+msgstr "المستكشفون وصنبور العملات"
 
 #: ../../04_building-apps/01_developer-tools.md:72
 msgid "[DecentralScan](https://decentralscan.com/) shows blocks, transactions, accounts, tokens and the data entries of dApps, so you can check the result of every call. The Testnet explorer is at [testnet.decentralscan.com](https://testnet.decentralscan.com/)."
@@ -214,7 +214,7 @@ msgstr "[DecentralScan](https://decentralscan.com/) تُظهر كتلة، معا
 
 #: ../../04_building-apps/01_developer-tools.md:73
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends free Testnet DCC to an address starting with `31`."
-msgstr "The [Testnetالفاصلة](https://testnet.decentralscan.com/faucet)}يرسل مجاناً Testnet DCC إلى عنوان يبدأ بـ `31`"
+msgstr "The [Testnetصنبور العملات](https://testnet.decentralscan.com/faucet)}يرسل مجاناً Testnet DCC إلى عنوان يبدأ بـ `31`"
 
 #: ../../04_building-apps/01_developer-tools.md:75
 #, python-brace-format

@@ -65,7 +65,7 @@ msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/)"
 
 #: ../../07_ecosystem-apps.md
 msgid "Faucet"
-msgstr "উজ্জ্বলতা"
+msgstr "ফসেট"
 
 #: ../../07_ecosystem-apps.md
 msgid "None"

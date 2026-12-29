@@ -352,7 +352,7 @@ msgstr ""
 
 #: ../../09_user-guides/02_cubensis-connect.md:69
 msgid "To try things out without real money, switch to **Testnet**, copy your address and get free DCC from the [Testnet faucet](https://testnet.decentralscan.com/faucet)."
-msgstr "لتجربة الأمور بدون مال حقيقي، التحول إلى **Testnet**، نسخ عنوانك والحصول على مجانا DCC من [Testnetالفاصلة](https://testnet.decentralscan.com/faucet)."
+msgstr "لتجربة الأمور بدون مال حقيقي، التحول إلى **Testnet**، نسخ عنوانك والحصول على مجانا DCC من [Testnetصنبور العملات](https://testnet.decentralscan.com/faucet)."
 
 #: ../../09_user-guides/02_cubensis-connect.md:71
 msgid "Send Tokens"
@@ -440,7 +440,7 @@ msgstr "[decentralscan.com](https://decentralscan.com/)"
 
 #: ../../09_user-guides/03_decentralscan.md
 msgid "[testnet.decentralscan.com](https://testnet.decentralscan.com/), with the [Testnet faucet](https://testnet.decentralscan.com/faucet)"
-msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/) مع [Testnetالفاصلة](https://testnet.decentralscan.com/faucet)"
+msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/) مع [Testnetصنبور العملات](https://testnet.decentralscan.com/faucet)"
 
 #: ../../09_user-guides/03_decentralscan.md:17
 msgid "Search"
@@ -622,7 +622,7 @@ msgstr "الحصول على Testnet DCC"
 #: ../../09_user-guides/03_decentralscan.md:74
 #, python-brace-format
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends 10 DCC to a Testnet address, once every 24 hours per address. Paste the address and submit. The {doc}`Quick Start <01_quick-start>` shows the same request from the command line."
-msgstr "يرسل [Testnetالفاصلة](https://testnet.decentralscan.com/faucet) 10DCC إلى عنوان Testnet، مرة كل 24 ساعة لكل عنوان. استلم العنوان واقدمه ويظهر {doc}`البداية السريعة <01_quick-start>` نفس الطلب من خط القيادة."
+msgstr "يرسل [Testnetصنبور العملات](https://testnet.decentralscan.com/faucet) 10DCC إلى عنوان Testnet، مرة كل 24 ساعة لكل عنوان. استلم العنوان واقدمه ويظهر {doc}`البداية السريعة <01_quick-start>` نفس الطلب من خط القيادة."
 
 #: ../../09_user-guides/03_decentralscan.md:76
 msgid "Everything Is Public"

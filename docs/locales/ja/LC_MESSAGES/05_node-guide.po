@@ -2647,7 +2647,7 @@ msgstr "`https://testnet.decentralscan.com/`"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Faucet"
-msgstr "蛇口"
+msgstr "フォーセット"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "`https://testnet.decentralscan.com/faucet`"
@@ -2699,7 +2699,7 @@ msgstr "Testnet DCCの取得"
 
 #: ../../05_node-guide/15_join-testnet.md:154
 msgid "Open the [faucet](https://testnet.decentralscan.com/faucet) and enter a Testnet address (it starts with `31`). To create an address, use the [wallet](https://testnet.decentral.exchange/) or `libs.crypto.address(seed, '!')` from `@decentralchain/transactions` (see [How-To Guides](../04_building-apps/03_how-to-guides))."
-msgstr "[蛇の蛇口](https://testnet.decentralscan.com/faucet) を開き、Testnet アドレス (`31` から始まる) を入力します。アドレスを作成するには、[ウォレット](https://testnet.decentral.exchange/) または `libs.crypto.address(seed, '!')` を `@decentralchain/transactions` から使用してください([ガイドの使い方](../04_building-apps/03_how-to-guides))。"
+msgstr "[フォーセットフォーセット](https://testnet.decentralscan.com/faucet) を開き、Testnet アドレス (`31` から始まる) を入力します。アドレスを作成するには、[ウォレット](https://testnet.decentral.exchange/) または `libs.crypto.address(seed, '!')` を `@decentralchain/transactions` から使用してください([ガイドの使い方](../04_building-apps/03_how-to-guides))。"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Open to the internet?"
