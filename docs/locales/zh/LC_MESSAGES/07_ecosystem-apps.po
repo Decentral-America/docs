@@ -160,7 +160,7 @@ msgstr "**指南 :** {doc}`DecentralScan 指南 <09_user-guides/03_decentralscan
 
 #: ../../07_ecosystem-apps.md:36
 msgid "Testnet Faucet"
-msgstr "Testnet 福塞特语"
+msgstr "Testnet 水龙头语"
 
 #: ../../07_ecosystem-apps.md:38
 #, python-brace-format

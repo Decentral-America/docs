@@ -292,5 +292,5 @@ msgstr "DecentralScan v2.1.0 (2026-06-13)"
 #: ../../08_release-notes.md:80
 #, python-brace-format
 msgid "The explorer gained the Testnet faucet: the `/faucet` page and the `POST /api/faucet` endpoint, paid from a dedicated wallet. v1.3.2 (2026-06-15) fixed the peer list, so **All Peers** shows the connected nodes. See {doc}`DecentralScan Guide <09_user-guides/03_decentralscan>`."
-msgstr "Der Entdecker erhielt den Testnet-Wasserhahn: die `/faucet`-Seite und den `POST /api/faucet`-Endpunkt, bezahlt von einer dedizierten Brieftasche. v1.3.2 (2026-06-15) fixierte die Peer-Liste, so dass **Alle Peers** die verbundenen Knoten zeigt. Siehe {doc}`DecentralScan Guide <09_user-guides/03_decentralscan>`."
+msgstr "Der Entdecker erhielt den Testnet-Faucet: die `/faucet`-Seite und den `POST /api/faucet`-Endpunkt, bezahlt von einer dedizierten Brieftasche. v1.3.2 (2026-06-15) fixierte die Peer-Liste, so dass **Alle Peers** die verbundenen Knoten zeigt. Siehe {doc}`DecentralScan Guide <09_user-guides/03_decentralscan>`."
 

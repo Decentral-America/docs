@@ -206,7 +206,7 @@ msgstr "DecentralChain IDE是Ride的浏览器IDE,其语法突出,类型和复杂
 
 #: ../../04_building-apps/01_developer-tools.md:70
 msgid "Explorer and Faucet"
-msgstr "探索者和福塞特"
+msgstr "探索者和水龙头"
 
 #: ../../04_building-apps/01_developer-tools.md:72
 msgid "[DecentralScan](https://decentralscan.com/) shows blocks, transactions, accounts, tokens and the data entries of dApps, so you can check the result of every call. The Testnet explorer is at [testnet.decentralscan.com](https://testnet.decentralscan.com/)."

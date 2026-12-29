@@ -2648,7 +2648,7 @@ msgstr "`https://testnet.decentralscan.com/`"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Faucet"
-msgstr "नल"
+msgstr "फ़ॉसेट"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "`https://testnet.decentralscan.com/faucet`"
@@ -2700,7 +2700,7 @@ msgstr "Testnet DCC"
 
 #: ../../05_node-guide/15_join-testnet.md:154
 msgid "Open the [faucet](https://testnet.decentralscan.com/faucet) and enter a Testnet address (it starts with `31`). To create an address, use the [wallet](https://testnet.decentral.exchange/) or `libs.crypto.address(seed, '!')` from `@decentralchain/transactions` (see [How-To Guides](../04_building-apps/03_how-to-guides))."
-msgstr "[नल](https://testnet.decentralscan.com/faucet) खोलें और Testnet पता दर्ज करें (यह `31`) के साथ शुरू होता है। एक पता बनाने के लिए, `@decentralchain/transactions` से [वॉलेट](https://testnet.decentral.exchange/) या `libs.crypto.address(seed, '!')` का उपयोग करें ([कैसे गाइड करने के लिए](../04_building-apps/03_how-to-guides)) देखें।"
+msgstr "[फ़ॉसेट](https://testnet.decentralscan.com/faucet) खोलें और Testnet पता दर्ज करें (यह `31`) के साथ शुरू होता है। एक पता बनाने के लिए, `@decentralchain/transactions` से [वॉलेट](https://testnet.decentral.exchange/) या `libs.crypto.address(seed, '!')` का उपयोग करें ([कैसे गाइड करने के लिए](../04_building-apps/03_how-to-guides)) देखें।"
 
 #: ../../05_node-guide/15_join-testnet.md:9
 msgid "Open to the internet?"

@@ -25,7 +25,7 @@ msgstr "Início rápido: Sua primeira transferência"
 
 #: ../../09_user-guides/01_quick-start.md:7
 msgid "This guide takes you from nothing to a confirmed transaction on the public Testnet in about ten minutes. You create an account, get free Testnet DCC from the faucet, send 1 DCC to another address and look the transaction up in the explorer."
-msgstr "Este guia leva você do nada para uma transação confirmada no público Testnet em cerca de dez minutos. Você cria uma conta, obtém Testnet DCC grátis da torneira, envia 1 DCC para outro endereço e procura a transação no explorador."
+msgstr "Este guia leva você do nada para uma transação confirmada no público Testnet em cerca de dez minutos. Você cria uma conta, obtém Testnet DCC grátis da faucet, envia 1 DCC para outro endereço e procura a transação no explorador."
 
 #: ../../09_user-guides/01_quick-start.md:9
 #, python-brace-format
@@ -34,7 +34,7 @@ msgstr "Testnet DCC não tem valor, então nada que você faz aqui pode custar-l
 
 #: ../../09_user-guides/01_quick-start.md:12
 msgid "Followed end to end on the public Testnet on 2026-10-27: the faucet paid 10 DCC in transaction `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy`, and the transfer in step 4 is transaction `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (height 99,864)."
-msgstr "Seguido do fim ao público Testnet em 2026-10-27: a torneira paga 10 DCC na transação `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy`, e a transferência na etapa 4 é a transação `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (altura 99,864)."
+msgstr "Seguido do fim ao público Testnet em 2026-10-27: a faucet paga 10 DCC na transação `26UPUF6Psun5KyPQ2UiZinzo9qDuny8Nu9TziwaoLPVy`, e a transferência na etapa 4 é a transação `BVVmaKri16PUJJqHbLmDRnzcyc4SdYbr6GQZgDhhFPxx` (altura 99,864)."
 
 #: ../../09_user-guides/01_quick-start.md:15
 msgid "Step 1: Set Up a Project"
@@ -72,7 +72,7 @@ msgstr "Passo 3: Obter Testnet DCC"
 
 #: ../../09_user-guides/01_quick-start.md:43
 msgid "The Testnet faucet sends 10 DCC to an address, once every 24 hours per address. Either open [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) and paste your address, or call the faucet's API:"
-msgstr "A torneira Testnet envia 10 DCC para um endereço, uma vez a cada 24 horas por endereço. Abra o [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) e cole seu endereço ou ligue para a API da torneira:"
+msgstr "A faucet Testnet envia 10 DCC para um endereço, uma vez a cada 24 horas por endereço. Abra o [testnet.decentralscan.com/faucet](https://testnet.decentralscan.com/faucet) e cole seu endereço ou ligue para a API da faucet:"
 
 #: ../../09_user-guides/01_quick-start.md:51
 msgid "A successful request returns the transfer's ID:"
@@ -80,7 +80,7 @@ msgstr "Uma requisição bem- sucedida devolve o ID da transferência:"
 
 #: ../../09_user-guides/01_quick-start.md:57
 msgid "The faucet answers `429` if the address already received DCC in the last 24 hours, and `400` for an address that is not a Testnet address."
-msgstr "A torneira responde `429` se o endereço já recebeu DCC nas últimas 24 horas, e `400` para um endereço que não é um endereço Testnet."
+msgstr "A faucet responde `429` se o endereço já recebeu DCC nas últimas 24 horas, e `400` para um endereço que não é um endereço Testnet."
 
 #: ../../09_user-guides/01_quick-start.md:59
 msgid "Check that the DCC arrived. Balances are in Decentralites, the smallest unit: 1 DCC is 100,000,000 Decentralites."
@@ -105,7 +105,7 @@ msgstr "O construtor define a taxa mínima, 0,001 DCC, então o saldo do remeten
 #: ../../09_user-guides/01_quick-start.md:88
 #, python-brace-format
 msgid "If the node rejects the transaction, `broadcast` throws with the node's error. The common ones are `negative dcc balance` (the faucet transfer is not in a block yet, or the balance is too low) and `Wrong chain-id` (the transaction was built for another network). See {ref}`Error Responses <05_node-guide/01_node-rest-api:Error Responses>` for the full list."
-msgstr "Se o nó rejeitar a transação, `broadcast` lança com o erro do nó. Os comuns são `negative dcc balance` (a transferência da torneira ainda não está em um bloco, ou o saldo é muito baixo) e `Wrong chain-id` (a transação foi construída para outra rede). Ver {ref}`Respostas de Erro <05_node-guide/01_node-rest-api:Error Responses>` para a lista completa."
+msgstr "Se o nó rejeitar a transação, `broadcast` lança com o erro do nó. Os comuns são `negative dcc balance` (a transferência da faucet ainda não está em um bloco, ou o saldo é muito baixo) e `Wrong chain-id` (a transação foi construída para outra rede). Ver {ref}`Respostas de Erro <05_node-guide/01_node-rest-api:Error Responses>` para a lista completa."
 
 #: ../../09_user-guides/01_quick-start.md:90
 msgid "Step 5: Look It Up in the Explorer"
@@ -134,7 +134,7 @@ msgstr "Passe `chainId: '?'`, e desenhe endereços com `libs.crypto.address(seed
 
 #: ../../09_user-guides/01_quick-start.md:100
 msgid "Fund the account with real DCC, for example from [Decentral.Exchange](https://decentral.exchange/). There is no Mainnet faucet."
-msgstr "Financiar a conta com DCC real, por exemplo a partir de [Decentral.Exchange](https://decentral.exchange/). Não há torneira Mainnet."
+msgstr "Financiar a conta com DCC real, por exemplo a partir de [Decentral.Exchange](https://decentral.exchange/). Não há faucet Mainnet."
 
 #: ../../09_user-guides/01_quick-start.md:102
 msgid "A seed phrase is not tied to a network: the same 15 words give a Testnet address and a different Mainnet address. Use a fresh seed for Mainnet rather than one you used in scripts or tests."
@@ -352,7 +352,7 @@ msgstr "**Editar** ao lado da rede abre seu **Endereço do nó** e **Endereço d
 
 #: ../../09_user-guides/02_cubensis-connect.md:69
 msgid "To try things out without real money, switch to **Testnet**, copy your address and get free DCC from the [Testnet faucet](https://testnet.decentralscan.com/faucet)."
-msgstr "Para experimentar as coisas sem dinheiro real, mude para **Testnet**, copie seu endereço e obtenha grátis DCC do [Torneira Testnet](https://testnet.decentralscan.com/faucet)."
+msgstr "Para experimentar as coisas sem dinheiro real, mude para **Testnet**, copie seu endereço e obtenha grátis DCC do [Faucet Testnet](https://testnet.decentralscan.com/faucet)."
 
 #: ../../09_user-guides/02_cubensis-connect.md:71
 msgid "Send Tokens"
@@ -440,7 +440,7 @@ msgstr "[decentralscan.com](https://decentralscan.com/)"
 
 #: ../../09_user-guides/03_decentralscan.md
 msgid "[testnet.decentralscan.com](https://testnet.decentralscan.com/), with the [Testnet faucet](https://testnet.decentralscan.com/faucet)"
-msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/), com o [Torneira Testnet](https://testnet.decentralscan.com/faucet)"
+msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/), com o [Faucet Testnet](https://testnet.decentralscan.com/faucet)"
 
 #: ../../09_user-guides/03_decentralscan.md:17
 msgid "Search"
@@ -622,7 +622,7 @@ msgstr "Obter Testnet DCC"
 #: ../../09_user-guides/03_decentralscan.md:74
 #, python-brace-format
 msgid "The [Testnet faucet](https://testnet.decentralscan.com/faucet) sends 10 DCC to a Testnet address, once every 24 hours per address. Paste the address and submit. The {doc}`Quick Start <01_quick-start>` shows the same request from the command line."
-msgstr "O [Torneira Testnet](https://testnet.decentralscan.com/faucet) envia 10 DCC para um endereço Testnet, uma vez a cada 24 horas por endereço. Colar o endereço e enviar. O {doc}`Início Rápido <01_quick-start>` mostra a mesma solicitação da linha de comando."
+msgstr "O [Faucet Testnet](https://testnet.decentralscan.com/faucet) envia 10 DCC para um endereço Testnet, uma vez a cada 24 horas por endereço. Colar o endereço e enviar. O {doc}`Início Rápido <01_quick-start>` mostra a mesma solicitação da linha de comando."
 
 #: ../../09_user-guides/03_decentralscan.md:76
 msgid "Everything Is Public"

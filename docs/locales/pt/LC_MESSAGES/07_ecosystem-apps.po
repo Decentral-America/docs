@@ -65,7 +65,7 @@ msgstr "[testnet.decentralscan.com](https://testnet.decentralscan.com/)"
 
 #: ../../07_ecosystem-apps.md
 msgid "Faucet"
-msgstr "Torneira"
+msgstr "Faucet"
 
 #: ../../07_ecosystem-apps.md
 msgid "None"
@@ -122,7 +122,7 @@ msgstr "`https://testnet-node.decentralchain.io`"
 #: ../../07_ecosystem-apps.md:18
 #, python-brace-format
 msgid "New here? The {doc}`Quick Start <09_user-guides/01_quick-start>` uses the faucet, a public node and DecentralScan to send a first Testnet transaction."
-msgstr "Nova aqui? O {doc}`Início Rápido <09_user-guides/01_quick-start>` usa a torneira, um nó público e o DecentralScan para enviar uma primeira transação do Testnet."
+msgstr "Nova aqui? O {doc}`Início Rápido <09_user-guides/01_quick-start>` usa a faucet, um nó público e o DecentralScan para enviar uma primeira transação do Testnet."
 
 #: ../../07_ecosystem-apps.md:22
 msgid "The web wallet and decentralized exchange. In a browser you can create or import an account, see your balances, send and receive DCC and tokens, lease DCC to a node, create aliases and trade token pairs. Your keys stay in your browser, and trades settle on the chain, so the exchange never holds your funds."
@@ -160,7 +160,7 @@ msgstr "**Guia:** {doc}`Guia DecentralScan <09_user-guides/03_decentralscan>`: b
 
 #: ../../07_ecosystem-apps.md:36
 msgid "Testnet Faucet"
-msgstr "Torneira Testnet"
+msgstr "Faucet Testnet"
 
 #: ../../07_ecosystem-apps.md:38
 #, python-brace-format
@@ -183,7 +183,7 @@ msgstr "**Guia:** {ref}`Início Rápido, Passo 3 <09_user-guides/01_quick-start:
 
 #: ../../07_ecosystem-apps.md:44
 msgid "There is no Mainnet faucet."
-msgstr "Não há torneira Mainnet."
+msgstr "Não há faucet Mainnet."
 
 #: ../../07_ecosystem-apps.md:48
 msgid "The browser-extension wallet. It keeps your keys encrypted in the extension and lets dApps ask for signatures without ever seeing a seed phrase. It works on Mainnet, Testnet and a custom network you choose. It is not in the browser extension stores yet, so you build it from the [DecentralChain repository](https://github.com/Decentral-America/DecentralChain/tree/main/apps/cubensis-connect)."
